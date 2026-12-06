@@ -8,7 +8,7 @@
 const CALL_USD = 42150;
 const MOMENT = "2026-12-06T13:45:00Z";
 const REASON =
-  "Bitcoin keeps sliding toward $42,150 because the forced deleveraging cascade that cut it from $59,000 to $43,000 in three days is still unwinding, with long liquidations feeding fresh selling faster than dip buyers are stepping in.";
+  "Bitcoin keeps sliding toward $42,150 — the next leg down if dip buyers stay absent — because the forced deleveraging cascade that cut it from $59,000 to $43,000 in three days is still unwinding, with long liquidations feeding fresh selling faster than dip buyers are stepping in.";
 
 console.log(`Bitcoin (BTC/USD) at ${MOMENT}: $${CALL_USD.toLocaleString("en-US")}.`);
 console.log(REASON);
